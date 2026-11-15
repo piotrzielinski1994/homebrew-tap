@@ -1,6 +1,6 @@
 cask "pureplayer" do
-  version "0.1.0"
-  sha256 "329290e687c3c84aae0cbd467accd47cb753d9aab55efcfdb4d3e4e8258126f4"
+  version "0.2.0"
+  sha256 "0c561dc236d8a07623b6283f006c60bfc24d950d795646706e231c2f526e7c8b"
 
   url "https://github.com/piotrzielinski1994/pureplayer/releases/download/v#{version}/pureplayer_#{version}_universal.dmg"
   name "pureplayer"
