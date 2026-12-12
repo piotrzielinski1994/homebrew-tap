@@ -9,8 +9,8 @@ cask "pureplayer" do
 
   app "pureplayer.app"
 
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/pureplayer.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/pureplayer.app"]
   end
 
   zap trash: [

@@ -9,8 +9,8 @@ cask "purerequest" do
 
   app "purerequest.app"
 
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/purerequest.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/purerequest.app"]
   end
 
   zap trash: [
