@@ -10,7 +10,7 @@ cask "puredeck" do
   app "puredeck.app"
 
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/puredeck.app"]
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/puredeck.app"]
   end
 
   zap trash: [
