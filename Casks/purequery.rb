@@ -9,6 +9,10 @@ cask "purequery" do
 
   app "purequery.app"
 
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/purequery.app"]
+  end
+
   zap trash: [
     "~/Library/Application Support/com.pzielinski.purequery",
     "~/Library/Caches/com.pzielinski.purequery",

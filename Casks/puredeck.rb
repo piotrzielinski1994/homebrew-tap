@@ -9,6 +9,10 @@ cask "puredeck" do
 
   app "puredeck.app"
 
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/puredeck.app"]
+  end
+
   zap trash: [
     "~/Library/Application Support/com.pzielinski.puredeck",
     "~/Library/Caches/com.pzielinski.puredeck",
