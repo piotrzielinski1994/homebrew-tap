@@ -1,6 +1,6 @@
 cask "puredeck" do
-  version "0.2.3"
-  sha256 "e6f6a99549413cb52f23366c0f4c0da88658898692825fb2f09aa12b85846e0e"
+  version "0.3.0"
+  sha256 "216fa2a974ab508084ef82a9e6cd1c854b65874ea21958139cc69f84a55e2a34"
 
   url "https://github.com/piotrzielinski1994/puredeck/releases/download/v#{version}/puredeck_#{version}_universal.dmg"
   name "puredeck"
