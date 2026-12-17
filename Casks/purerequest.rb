@@ -1,6 +1,6 @@
 cask "purerequest" do
-  version "0.1.2"
-  sha256 "fe8627ba0a2a65e26c7763ccde388abf7cc63db6a4d703f3a308ee55040bb01f"
+  version "0.1.3"
+  sha256 "999d014d86bdb0fe7e98d3eca605bf615d0975fa7b83914c27a5295f4eca3a93"
 
   url "https://github.com/piotrzielinski1994/purerequest/releases/download/v#{version}/purerequest_#{version}_universal.dmg"
   name "purerequest"
