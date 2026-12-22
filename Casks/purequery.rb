@@ -1,6 +1,6 @@
 cask "purequery" do
-  version "0.3.2"
-  sha256 "428f49352bd05a1696aee0afd9c808c9ffb32ba8339865ed06087e189b2233eb"
+  version "0.3.3"
+  sha256 "1d367369d7d1ea63facc4d7de19888c084d7a494c04b0c012c80ddd6963c01be"
 
   url "https://github.com/piotrzielinski1994/purequery/releases/download/v#{version}/purequery_#{version}_universal.dmg"
   name "purequery"
